@@ -8,7 +8,7 @@ The dashboard transforms box-office data into meaningful visual insights, helpin
 
 ## Dashboard Preview
 
-![Worldwide Movie Trends Dashboard](Images/Worldwide-Movie-Trends.png)
+![Worldwide Movie Trends Dashboard](Worldwide-Movie-Trends.png)
 
 ## Project Objectives
 
